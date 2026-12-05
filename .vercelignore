@@ -1,0 +1,7 @@
+tests/
+notebook/
+.venv/
+venv/
+.pytest_cache/
+__pycache__/
+*.zip

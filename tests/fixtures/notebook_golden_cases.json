@@ -1,0 +1,298 @@
+{
+  "meta": {
+    "source": "final_model.predict inside the notebook",
+    "note": "raw = before clipping to [0,100] and rounding"
+  },
+  "cases": [
+    {
+      "input": {
+        "sleep_hours": 8.0,
+        "study_hours_per_day": 9.0,
+        "stress_level": 4,
+        "phone_usage_hours": 10.5,
+        "focus_level_1_5": 1
+      },
+      "expected_raw_score": 46.717818782507024
+    },
+    {
+      "input": {
+        "sleep_hours": 3.5,
+        "study_hours_per_day": 6.5,
+        "stress_level": 3,
+        "phone_usage_hours": 7.0,
+        "focus_level_1_5": 4
+      },
+      "expected_raw_score": 53.51858799419178
+    },
+    {
+      "input": {
+        "sleep_hours": 9.5,
+        "study_hours_per_day": 2.0,
+        "stress_level": 4,
+        "phone_usage_hours": 4.0,
+        "focus_level_1_5": 5
+      },
+      "expected_raw_score": 54.54734399682049
+    },
+    {
+      "input": {
+        "sleep_hours": 7.0,
+        "study_hours_per_day": 9.0,
+        "stress_level": 2,
+        "phone_usage_hours": 2.5,
+        "focus_level_1_5": 3
+      },
+      "expected_raw_score": 70.4609924807924
+    },
+    {
+      "input": {
+        "sleep_hours": 5.5,
+        "study_hours_per_day": 9.0,
+        "stress_level": 1,
+        "phone_usage_hours": 2.0,
+        "focus_level_1_5": 3
+      },
+      "expected_raw_score": 69.43665977852638
+    },
+    {
+      "input": {
+        "sleep_hours": 3.5,
+        "study_hours_per_day": 10.0,
+        "stress_level": 4,
+        "phone_usage_hours": 6.0,
+        "focus_level_1_5": 1
+      },
+      "expected_raw_score": 41.23687775695612
+    },
+    {
+      "input": {
+        "sleep_hours": 4.0,
+        "study_hours_per_day": 9.5,
+        "stress_level": 2,
+        "phone_usage_hours": 8.0,
+        "focus_level_1_5": 3
+      },
+      "expected_raw_score": 53.12820871214985
+    },
+    {
+      "input": {
+        "sleep_hours": 10.0,
+        "study_hours_per_day": 4.0,
+        "stress_level": 1,
+        "phone_usage_hours": 7.0,
+        "focus_level_1_5": 2
+      },
+      "expected_raw_score": 55.11052122576188
+    },
+    {
+      "input": {
+        "sleep_hours": 9.5,
+        "study_hours_per_day": 7.5,
+        "stress_level": 2,
+        "phone_usage_hours": 9.0,
+        "focus_level_1_5": 2
+      },
+      "expected_raw_score": 61.3151295350148
+    },
+    {
+      "input": {
+        "sleep_hours": 4.5,
+        "study_hours_per_day": 9.5,
+        "stress_level": 4,
+        "phone_usage_hours": 11.5,
+        "focus_level_1_5": 2
+      },
+      "expected_raw_score": 40.2986561295172
+    },
+    {
+      "input": {
+        "sleep_hours": 7.5,
+        "study_hours_per_day": 2.5,
+        "stress_level": 4,
+        "phone_usage_hours": 9.0,
+        "focus_level_1_5": 5
+      },
+      "expected_raw_score": 45.27222053380182
+    },
+    {
+      "input": {
+        "sleep_hours": 8.0,
+        "study_hours_per_day": 4.0,
+        "stress_level": 5,
+        "phone_usage_hours": 7.5,
+        "focus_level_1_5": 3
+      },
+      "expected_raw_score": 45.81482939349659
+    },
+    {
+      "input": {
+        "sleep_hours": 5.5,
+        "study_hours_per_day": 1.5,
+        "stress_level": 3,
+        "phone_usage_hours": 11.5,
+        "focus_level_1_5": 3
+      },
+      "expected_raw_score": 22.193701953235955
+    },
+    {
+      "input": {
+        "sleep_hours": 4.0,
+        "study_hours_per_day": 1.0,
+        "stress_level": 3,
+        "phone_usage_hours": 7.0,
+        "focus_level_1_5": 5
+      },
+      "expected_raw_score": 29.496670910543163
+    },
+    {
+      "input": {
+        "sleep_hours": 8.0,
+        "study_hours_per_day": 5.5,
+        "stress_level": 1,
+        "phone_usage_hours": 2.0,
+        "focus_level_1_5": 1
+      },
+      "expected_raw_score": 60.889713472798185
+    },
+    {
+      "input": {
+        "sleep_hours": 10.0,
+        "study_hours_per_day": 10.0,
+        "stress_level": 1,
+        "phone_usage_hours": 10.5,
+        "focus_level_1_5": 4
+      },
+      "expected_raw_score": 71.20204896532752
+    },
+    {
+      "input": {
+        "sleep_hours": 8.0,
+        "study_hours_per_day": 9.5,
+        "stress_level": 4,
+        "phone_usage_hours": 5.5,
+        "focus_level_1_5": 3
+      },
+      "expected_raw_score": 63.77749016736817
+    },
+    {
+      "input": {
+        "sleep_hours": 9.0,
+        "study_hours_per_day": 1.5,
+        "stress_level": 5,
+        "phone_usage_hours": 3.5,
+        "focus_level_1_5": 1
+      },
+      "expected_raw_score": 30.26292348772212
+    },
+    {
+      "input": {
+        "sleep_hours": 10.0,
+        "study_hours_per_day": 9.0,
+        "stress_level": 4,
+        "phone_usage_hours": 5.5,
+        "focus_level_1_5": 4
+      },
+      "expected_raw_score": 72.73034477118867
+    },
+    {
+      "input": {
+        "sleep_hours": 6.5,
+        "study_hours_per_day": 3.0,
+        "stress_level": 1,
+        "phone_usage_hours": 9.5,
+        "focus_level_1_5": 4
+      },
+      "expected_raw_score": 46.84437474422285
+    },
+    {
+      "input": {
+        "sleep_hours": 4.0,
+        "study_hours_per_day": 6.5,
+        "stress_level": 3,
+        "phone_usage_hours": 10.5,
+        "focus_level_1_5": 4
+      },
+      "expected_raw_score": 49.63541604269374
+    },
+    {
+      "input": {
+        "sleep_hours": 4.0,
+        "study_hours_per_day": 7.0,
+        "stress_level": 5,
+        "phone_usage_hours": 11.5,
+        "focus_level_1_5": 4
+      },
+      "expected_raw_score": 45.61023610915427
+    },
+    {
+      "input": {
+        "sleep_hours": 6.5,
+        "study_hours_per_day": 5.0,
+        "stress_level": 1,
+        "phone_usage_hours": 8.5,
+        "focus_level_1_5": 2
+      },
+      "expected_raw_score": 49.21658274442892
+    },
+    {
+      "input": {
+        "sleep_hours": 9.0,
+        "study_hours_per_day": 1.5,
+        "stress_level": 4,
+        "phone_usage_hours": 4.5,
+        "focus_level_1_5": 5
+      },
+      "expected_raw_score": 48.95977629682267
+    },
+    {
+      "input": {
+        "sleep_hours": 9.0,
+        "study_hours_per_day": 6.0,
+        "stress_level": 2,
+        "phone_usage_hours": 6.5,
+        "focus_level_1_5": 1
+      },
+      "expected_raw_score": 55.85309364694385
+    },
+    {
+      "input": {
+        "sleep_hours": 3.0,
+        "study_hours_per_day": 0.5,
+        "stress_level": 5,
+        "phone_usage_hours": 12.0,
+        "focus_level_1_5": 1
+      },
+      "expected_raw_score": -10.207379960773402
+    },
+    {
+      "input": {
+        "sleep_hours": 10.0,
+        "study_hours_per_day": 10.0,
+        "stress_level": 1,
+        "phone_usage_hours": 0.5,
+        "focus_level_1_5": 5
+      },
+      "expected_raw_score": 91.7155919995449
+    },
+    {
+      "input": {
+        "sleep_hours": 12.0,
+        "study_hours_per_day": 15.0,
+        "stress_level": 3,
+        "phone_usage_hours": 2.0,
+        "focus_level_1_5": 3
+      },
+      "expected_raw_score": 75.9410890928531
+    },
+    {
+      "input": {
+        "sleep_hours": 8.0,
+        "study_hours_per_day": 6.0,
+        "stress_level": 3,
+        "phone_usage_hours": 2.0,
+        "focus_level_1_5": 5
+      },
+      "expected_raw_score": 76.76047798744791
+    }
+  ]
+}
