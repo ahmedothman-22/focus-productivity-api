@@ -34,6 +34,13 @@ requirements.txt                 Runtime dependencies
 requirements-dev.txt             Development dependencies
 .python-version                  Python version
 ```
+Live API Documentation
+
+The deployed API is available on Vercel:
+
+Open API Documentation
+
+Note: The Swagger UI may require API key authorization before testing the /predict endpoint. Click Authorize and provide a valid API key.
 
 ## Run Locally
 
