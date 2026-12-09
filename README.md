@@ -4,6 +4,16 @@ A student productivity prediction model developed and evaluated in a Jupyter Not
 
 The API accepts five input features and returns an estimated productivity score on a scale of **0–100**.
 
+## Live API Documentation
+
+The deployed API is available on Vercel:
+
+[Open API Documentation](https://focus-productivity-api.vercel.app/docs)
+
+**Note:** The Swagger UI may require API key authorization before testing the `/predict` endpoint. Click **Authorize** and provide a valid API key.
+
+The `/health` endpoint does not require authentication.
+
 ## Project Structure
 
 ```text
@@ -34,13 +44,6 @@ requirements.txt                 Runtime dependencies
 requirements-dev.txt             Development dependencies
 .python-version                  Python version
 ```
-Live API Documentation
-
-The deployed API is available on Vercel:
-
-Open API Documentation
-
-Note: The Swagger UI may require API key authorization before testing the /predict endpoint. Click Authorize and provide a valid API key.
 
 ## Run Locally
 
@@ -72,8 +75,8 @@ uvicorn app.main:app --reload --port 8000
 
 The API will be available at:
 
-- API: `http://localhost:8000`
-- Interactive API Documentation: `http://localhost:8000/docs`
+- **API:** `http://localhost:8000`
+- **Interactive API Documentation:** `http://localhost:8000/docs`
 
 ## API Endpoints
 
