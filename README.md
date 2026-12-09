@@ -1,6 +1,4 @@
-تقدر تنسخ النسخة المنسقة دي مباشرة في `ai/focus-productivity-api/README.md`:
 
-```markdown
 # Student Productivity Prediction API
 
 FastAPI service serving a pre-trained **Linear Regression** pipeline (`scikit-learn`) to predict a student's productivity score (`0–100`). Ready for Vercel deployment.
@@ -13,7 +11,6 @@ python -m venv .venv
 pip install -r requirements-dev.txt
 uvicorn app.main:app --reload --port 8000
 
-```
 
 Interactive docs: `http://localhost:8000/docs`
 
