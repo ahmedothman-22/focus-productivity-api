@@ -68,7 +68,6 @@ asyncio_mode = "auto"
 testpaths = ["tests"]
 filterwarnings = [
     "ignore::DeprecationWarning",
-    "ignore::urllib3.exceptions.InsecureRequestWarning",
 ]
 
 [tool.coverage.run]
