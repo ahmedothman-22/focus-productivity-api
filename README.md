@@ -1,16 +1,39 @@
 # Student Productivity Prediction API
 
-A FastAPI service that serves a pre-trained **Linear Regression** pipeline built with `scikit-learn` to estimate student productivity scores on a scale of **0–100**.
+A student productivity prediction model developed and evaluated in a Jupyter Notebook, then integrated into a **FastAPI** service and deployed on **Vercel** as a REST API.
 
-The API is designed for local development and deployment on **Vercel**.
+The API accepts five input features and returns an estimated productivity score on a scale of **0–100**.
 
-## Features
+## Project Structure
 
-- Productivity score prediction using a pre-trained ML pipeline.
-- Input validation for all five required features.
-- Optional API key authentication.
-- Health check endpoint.
-- Automated tests and GitHub Actions integration.
+```text
+app/
+  main.py            FastAPI application and endpoint definitions
+  security.py        Optional API key protection
+  model_service.py   Model loading and prediction logic
+  schemas.py         Request and response validation
+  transformers.py    Feature transformation logic
+
+models/
+  productivity_linear_model.joblib
+
+tests/
+  test_api_parity.py
+  test_auth.py
+  conftest.py
+  fixtures/
+    notebook_golden_cases.json
+
+notebook/
+  export_golden_cell.py
+
+index.py                         Vercel entry point
+.github/workflows/tests.yml      GitHub Actions workflow
+vercel.json                      Vercel configuration
+requirements.txt                 Runtime dependencies
+requirements-dev.txt             Development dependencies
+.python-version                  Python version
+```
 
 ## Run Locally
 
@@ -26,12 +49,6 @@ python -m venv .venv
 
 ```powershell
 .venv\Scripts\Activate.ps1
-```
-
-**macOS / Linux:**
-
-```bash
-source .venv/bin/activate
 ```
 
 ### 3. Install Dependencies
@@ -156,9 +173,7 @@ GitHub Actions automatically runs the tests on every push and pull request.
 4. Optionally, configure `API_KEY` in Vercel Environment Variables.
 5. Redeploy if environment variables were changed.
 6. Verify the deployment using:
-
    - `GET /health`
    - `POST /predict`
 
 Use your production deployment URL when testing the endpoints.
-
